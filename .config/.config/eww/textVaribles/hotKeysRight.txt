@@ -1,0 +1,21 @@
+SUPER + W = move focus up
+
+SUPER + A = move focus left
+
+SUPER + S = move focus down
+
+SUPER + D = move focus right
+
+SUPER + ALT + W = move window up
+
+SUPER + ALT + A = move window left
+
+SUPER + ALT + S = move window down
+
+SUPER + ALT + D = move window right
+
+SUPER + Z = hidden workspace
+
+SUPER + ALT + Z = move window to hidden workspace
+
+SUPER + ALT + 1-3 = move window to 1-3 window

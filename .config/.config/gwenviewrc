@@ -1,0 +1,30 @@
+[General]
+LastUsedVersion=210800
+
+[MainWindow]
+MenuBar=Disabled
+
+[Recent Files]
+File1[$e]=$HOME/Downloads/lovely-maids-cafe-dress-png-clipart-thumbnail-removebg-preview.png
+File10[$e]=$HOME/.local/share/Trash/files/zzimages2.jpg
+File2[$e]=$HOME/Downloads/2997544.png
+File3[$e]=$HOME/Downloads/anime-natural-light-landscape-forest-studio-ghibli-hd-wallpaper-thumb(1).jpg
+File4[$e]=$HOME/Downloads/wallhaven-k78rw7_1366x768.png
+File5[$e]=$HOME/Downloads/zzimages.jpg
+File6[$e]=$HOME/Downloads/train-sakura-moewalls-com.mp4
+File7[$e]=$HOME/Downloads/jobs/jobs/jobs-and-quotes/quote-job-section.png
+File8[$e]=$HOME/Documents/view-search/index.md
+File9[$e]=$HOME/Downloads/Mashoom Data Export/[Content_Types].xml
+Name1[$e]=lovely-maids-cafe-dress-png-clipart-thumbnail-removebg-preview.png
+Name10[$e]=zzimages2.jpg
+Name2[$e]=2997544.png
+Name3[$e]=anime-natural-light-landscape-forest-studio-ghibli-hd-wallpaper-thumb(1).jpg
+Name4[$e]=wallhaven-k78rw7_1366x768.png
+Name5[$e]=zzimages.jpg
+Name6[$e]=train-sakura-moewalls-com.mp4
+Name7[$e]=quote-job-section.png
+Name8[$e]=index.md
+Name9[$e]=[Content_Types].xml
+
+[SideBar]
+InformationSplitterSizes=207,246

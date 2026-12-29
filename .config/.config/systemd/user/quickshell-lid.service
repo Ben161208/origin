@@ -1,0 +1,10 @@
+[Unit]
+Description=Restart Quickshell on Lid State Change
+After=sleep.target suspend.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/lid-quickshell.sh
+
+[Install]
+WantedBy=sleep.target suspend.target

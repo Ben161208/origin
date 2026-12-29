@@ -1,0 +1,278 @@
+;######################;
+;###MULTIPUSE BUTTON###;
+;######################;
+
+(defpoll multi_theme :interval "1ms"
+    '$HOME/.config/eww/script/multi_button/multiButtonTheme.sh'
+)
+
+(defwidget multi_button []
+    (button
+        :class multi_theme
+        :onclick "eww close  topbar"
+    )
+)
+
+;#################;
+;###WORKSPACE 1###;
+;#################;
+
+(defpoll workspace_1 :interval "1ms"
+    '/home/personal/.config/eww/script/workspace/workspace1.sh'
+)
+
+(defwidget workspace1 []
+    (button :onclick "hyprctl dispatch workspace 1" :class "${workspace_1}"( label :text "1")
+    )
+)
+
+;#################;
+;###WORKSPACE 2###;
+;#################;
+
+(defpoll workspace_2 :interval "1ms" '/home/personal/.config/eww/script/workspace/workspace2.sh')
+
+(defwidget workspace2 []
+    (button :onclick "hyprctl dispatch workspace 2" :class "${workspace_2}" (label :text "2")
+    )
+)
+
+;#################;
+;###WORKSPACE 3###;
+;#################;
+
+(defpoll workspace_3 :interval "1ms"
+    '/home/personal/.config/eww/script/workspace/workspace3.sh'
+)
+
+(defwidget workspace3 []
+    (button  :onclick ""hyprctl eval 'hl.dispatch(hl.dsp.focus({ workspace = \"1\" }))'" "1")" :class "${workspace_3}" (label :text "3")
+    )
+)
+
+;#################;
+;###WORKSPACE 4###;
+;#################;
+
+(defpoll workspace_4 :interval "1ms"
+    '/home/personal/.config/eww/script/workspace/workspace4.sh'
+)
+(defwidget workspace4 []
+    (button :onclick "hyprctl dispatch workspace 4" :class "${workspace_4}" (label :text "4")
+    )
+)
+
+;#################;
+;###WORKSPACE 5###;
+;#################;
+
+(defpoll workspace_5 :interval "1ms"
+    '/home/personal/.config/eww/script/workspace/workspace5.sh'
+)
+
+(defwidget workspace5 []
+    (button :onclick "hyprctl dispatch workspace 5" :class "${workspace_5}" (label :text "5")
+    )
+)
+
+;#################;
+;###WORKSPACE 6###;
+;#################;
+
+(defpoll workspace_6 :interval "1ms"
+    '/home/personal/.config/eww/script/workspace/workspace6.sh'
+)
+
+(defwidget workspace6 []
+    (button :onclick "hyprctl dispatch workspace 6" :class "${workspace_6}" (label :text "6")
+    )
+)
+
+;#################;
+;###WORKSPACE 7###;
+;#################;
+
+(defpoll workspace_7 :interval "1ms"
+    '/home/personal/.config/eww/script/workspace/workspace7.sh'
+)
+
+(defwidget workspace7 []
+    (button :onclick "hyprctl dispatch workspace 7" :class "${workspace_7}" (label :text "7")
+    )
+)
+
+;#################;
+;###WORKSPACE 8###;
+;#################;
+
+(defpoll workspace_8 :interval "1ms"
+    '/home/personal/.config/eww/script/workspace/workspace8.sh'
+)
+
+(defwidget workspace8 []
+    (button :onclick "hyprctl dispatch workspace 8" :class "${workspace_8}" (label :text "8")
+    )
+)
+
+;#################;
+;###WORKSPACE 9###;
+;#################;
+
+(defpoll workspace_9 :interval "1ms"
+    '/home/personal/.config/eww/script/workspace/workspace9.sh'
+)
+
+(defwidget workspace9 []
+    (button :onclick "hyprctl dispatch workspace 9" :class "${workspace_9}" (label :text "9")
+    )
+)
+
+;##################;
+;###WORKSPACE 10###;
+;##################;
+
+(defpoll workspace_10 :interval "1ms"
+    '/home/personal/.config/eww/script/workspace/workspace10.sh'
+)
+
+(defwidget workspace10 []
+    (button :onclick "hyprctl dispatch workspace 10" :class "${workspace_10}" (label :text "10")
+    )
+)
+
+;#############################;
+;###COMBINING ALL WORKSPACE###;
+;#############################;
+
+(defpoll workspaceWrapTheme :interval "1ms"
+    '$HOME/.config/eww/script/workspace/workspaceWrap.sh'
+)
+
+(defpoll workspaceWrapWrapTheme :interval "1ms"
+    '$HOME/.config/eww/script/workspace/workspaceWrapWrap.sh'
+)
+
+(defwidget workspace []
+  (box :halign "center" :class "${workspaceWrapTheme}" :space-evenly false
+    (box :spacing 6 :class "${workspaceWrapWrapTheme}" :space-evenly false
+      (workspace1)
+      (workspace2)
+      (workspace3)
+      (workspace4)
+      (workspace5)
+      (workspace6)
+      (workspace7)
+      (workspace8)
+      (workspace9)
+      (workspace10)
+    )
+  )
+)
+
+;###################;
+;###TIME AND DATE###;
+;###################;
+
+(defpoll time :interval "1ms"
+    'date +%H:%M:%S'
+)
+
+(defpoll date :interval "1ms"
+    'date +%D'
+)
+
+(defpoll date_time_theme :interval "1ms"
+    '$HOME/.config/eww/script/dateTime/dateTimeTheme.sh'
+)
+
+(defwidget date_time_widget []
+    (box
+        :class date_time_theme
+        (label :text "${date} ${time}")
+    )
+)
+
+;#############;
+;###BATTERY###;
+;#############;
+
+(defpoll battery_status :interval "1s"
+    'cat /sys/class/power_supply/BAT0/status'
+)
+
+(defpoll battery_percentage :interval "5s"
+    'cat /sys/class/power_supply/BAT0/capacity'
+)
+
+(defpoll battery_safe_theme :interval "1ms"
+    '$HOME/.config/eww/script/battery/batteryTheme.sh'
+)
+
+(defpoll battery_low_theme :interval "1ms"
+    '$HOME/.config/eww/script/battery/batteryLowTheme.sh'
+)
+
+(defwidget battery_widget []
+    (box
+        :class {battery_status == "Charging"
+                    ? "${battery_safe_theme}"
+                    : (battery_percentage <=20)
+                        ? "${battery_low_theme}"
+                        : "${battery_safe_theme}"
+
+                }
+        (label :text
+        {battery_status == "Charging"
+                    ? "⚡${battery_percentage}%"
+                    : "${battery_percentage}%"
+        }
+        )
+    )
+)
+
+;########################;
+;###ORDER OF POSITIONS###;
+;########################;
+
+(defwidget left []
+    (box :orientation "h" :space-evenly false
+        (date_time_widget)
+    )
+)
+
+(defwidget center []
+    (box :orientation "h" :space-evenly false :class "center"
+        (workspace)
+    )
+)
+
+(defwidget right []
+    (box :orientation "h" :space-evenly false :spacing 140
+        (multi_button)
+        (battery_widget)
+    )
+)
+
+(defwidget combined []
+    (box :orientation "h" :space-evenly false
+        (left)
+        (center)
+        (right)
+    )
+)
+
+;############;
+;###TOPBAR###;
+;############;
+
+(defwindow topbar
+    :geometry (geometry :y "15px"
+                        :x "0px"
+                        :width "1336px"
+                        :height "20px"
+                        :anchor "top center"
+            )
+    :exclusive true
+    :monitor 0
+    (combined)
+)

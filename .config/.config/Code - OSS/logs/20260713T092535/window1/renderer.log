@@ -1,0 +1,6 @@
+2026-07-13 09:25:41.759 [info] Started local extension host with pid 29028.
+2026-07-13 09:25:42.133 [info] Started initializing default profile extensions in extensions installation folder. file:///home/personal/.vscode-oss/extensions
+2026-07-13 09:25:43.593 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-13 09:25:44.921 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/personal/.vscode-oss/extensions
+2026-07-13 09:25:48.339 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-13 09:25:49.260 [info] [perf] Render performance baseline is 58ms

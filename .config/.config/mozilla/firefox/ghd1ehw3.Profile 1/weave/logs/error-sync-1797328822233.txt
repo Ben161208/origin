@@ -1,0 +1,64 @@
+1797328005358	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1797328007227	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328007273	Sync.Engine.Tabs	DEBUG	breach alerts db: opening database
+1797328007274	Sync.Engine.Tabs	DEBUG	breach alerts db: checking if initialization is necessary
+1797328007275	Sync.Engine.Tabs	DEBUG	breach alerts db: preparing
+1797328007275	Sync.Engine.Tabs	DEBUG	breach alerts db: finishing writable database open
+1797328007275	Sync.Engine.Tabs	DEBUG	breach alerts db: database open successful
+1797328008169	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328750436	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write - bumping score
+1797328750461	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328750505	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1797328750505	FirefoxAccounts	DEBUG	getOAuthToken enter for scope 'profile'
+1797328750506	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1797328750506	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token with scope 'profile'
+1797328750506	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1797328750764	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile 304
+1797328751094	Sync.RemoteTabs	INFO	Generating tab list with filter
+1797328751139	Sync.Engine.Tabs	WARN	Dropping tabs from an unknown client: w7nDWX9RaDGF
+1797328751140	Sync.RemoteTabs	INFO	Final tab list has 0 clients with 0 tabs.
+1797328757300	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328757345	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328758485	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328761416	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328761843	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328764676	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328764720	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328765694	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328780119	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328783114	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328788508	Sync.SyncScheduler	DEBUG	Going to sleep, doing a quick sync.
+1797328788509	Sync.Service	DEBUG	User-Agent: Firefox/161.0.1 (Linux x86_64) FxSync/1.163.0.20261201200315.desktop
+1797328788509	Sync.Service	INFO	Starting sync at 2026-12-15 09:59:48 in browser session qaI_e_aq7u_2
+1797328788509	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1797328788513	Sync.Status	INFO	Resetting Status.
+1797328788513	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1797328788514	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1797328793705	Sync.SyncScheduler	DEBUG	Network link status changed to "down". Offline?: false
+1797328793705	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1797328793774	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1797328793783	Sync.SyncScheduler	DEBUG	Woke from sleep.
+1797328793786	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1797328793791	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1797328794909	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328799446	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write - bumping score
+1797328799470	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328799503	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1797328799538	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1797328799548	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1797328799549	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1797328799555	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1797328802729	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328804401	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328805098	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328805734	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328806198	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328808023	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328808900	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328810157	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1797328822229	Sync.Resource	WARN	GET request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/282813466/info/collections failed: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available
+1797328822229	Sync.Status	DEBUG	Status.sync: success.sync => error.login.reason.network
+1797328822229	Sync.Status	DEBUG	Status.service: success.status_ok => error.sync.failed
+1797328822229	Sync.ErrorHandler	ERROR	Sync encountered an error: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available
+1797328822229	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=reschedule)
+1797328822233	Sync.Service	DEBUG	Exception calling anonymous function: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available

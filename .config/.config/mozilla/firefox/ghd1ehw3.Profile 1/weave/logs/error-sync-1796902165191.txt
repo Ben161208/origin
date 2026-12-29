@@ -1,0 +1,126 @@
+1796893405374	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1796893475263	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893475293	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893475296	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893475306	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893476967	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1796893477047	Sync.Engine.Tabs	DEBUG	breach alerts db: opening database
+1796893477049	Sync.Engine.Tabs	DEBUG	breach alerts db: checking if initialization is necessary
+1796893477050	Sync.Engine.Tabs	DEBUG	breach alerts db: preparing
+1796893477051	Sync.Engine.Tabs	DEBUG	breach alerts db: finishing writable database open
+1796893477051	Sync.Engine.Tabs	DEBUG	breach alerts db: database open successful
+1796893483865	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1796893492646	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1796893500252	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write - bumping score
+1796893500308	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893500354	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1796893502255	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1796893505410	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1796893506558	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1796893506558	FirefoxAccounts	DEBUG	getOAuthToken enter for scope 'profile'
+1796893506558	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1796893506558	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token with scope 'profile'
+1796893506559	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1796893506916	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile 304
+1796893576784	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write - bumping score
+1796893576955	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1796893577398	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893577884	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893577961	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893577987	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893577994	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893585535	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1796893587528	Sync.SyncScheduler	DEBUG	Going to sleep, doing a quick sync.
+1796893587531	Sync.Service	DEBUG	User-Agent: Firefox/161.0.1 (Linux x86_64) FxSync/1.163.0.20261201200315.desktop
+1796893587536	Sync.Service	INFO	Starting sync at 2026-12-10 09:06:27 in browser session AKGJ1BefaaI9
+1796893587536	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1796893587569	Sync.Status	INFO	Resetting Status.
+1796893587569	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1796893587569	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893587802	Sync.Resource	DEBUG	GET success 200 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/282813466/info/collections
+1796893587803	Sync.Service	DEBUG	Fetching global metadata record
+1796893587803	Sync.Service	DEBUG	Weave Version: 1.163.0 Local Storage: 5 Remote Storage: 5
+1796893587803	Sync.Service	DEBUG	Fetching and verifying -- or generating -- symmetric keys.
+1796893587803	Sync.Service	INFO	Testing info/collections: {"prefs":1775432793.67,"forms":1796811069.6,"bookmarks":1792429920.11,"history":1796811069.82,"clients":1796893398.7,"addons":1775432801.96,"passwords":1791232357.12,"crypto":1774708168.11,"tabs":1796893401.27,"meta":1774708176.9}
+1796893587803	Sync.CollectionKeyManager	INFO	Testing for updateNeeded. Last modified: 1774708168.11
+1796893587810	Sync.Synchronizer	INFO	Updating enabled engines: 1 clients.
+1796893587818	Sync.Synchronizer	INFO	Syncing specified engines: ["tabs"]
+1796893587881	Sync.Engine.Tabs	INFO	update_local_state has 3 tab entries
+1796893587891	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/open-uri
+1796893587891	FirefoxAccounts	TRACE	Getting command keys: https://identity.mozilla.com/cmd/close-uri/v1
+1796893587942	Sync.Engine.Tabs	INFO	Records: 0 applied, 0 successfully, 0 failed to apply, 0 newly failed to apply, 0 reconciled.
+1796893587945	Sync.Engine.Tabs	DEBUG	Updating last sync to 1796893401.27
+1796893587949	Sync.Engine.Tabs	INFO	prepare_for_upload found 3 tabs
+1796893587952	Sync.Engine.Tabs	INFO	Uploading 1 outgoing records
+1796893587963	Sync.Engine.Tabs	INFO	Posting 1 records of 1579 bytes with batch=true
+1796893587969	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1796893587987	Sync.Collection	DEBUG	POST Length: 1579
+1796897557800	Sync.SyncScheduler	DEBUG	Network link status changed to "down". Offline?: false
+1796897557810	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1796897557818	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1796897557856	Sync.SyncScheduler	DEBUG	Woke from sleep.
+1796897557859	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1796897557922	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1796897561468	Sync.Engine.Tabs.Tracker	DEBUG	Detected a tab change, but conditions aren't met for a quick write or a score bump
+1796897565344	Sync.SyncScheduler	DEBUG	Network link status changed to "up". Offline?: false
+1796897565344	Sync.SyncScheduler	DEBUG	Network link looks up. Syncing.
+1796897565372	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1796897565376	Sync.Service	DEBUG	User-Agent: Firefox/161.0.1 (Linux x86_64) FxSync/1.163.0.20261201200315.desktop
+1796897565376	Sync.Service	INFO	Starting sync at 2026-12-10 10:12:45 in browser session AKGJ1BefaaI9
+1796897565376	Sync.Service	DEBUG	Exception calling anonymous function: LockException: Could not acquire lock. Label: "service.js: sync".(resource://services-sync/util.sys.mjs:43:5) JS Stack trace: LockException@util.sys.mjs:43:5
+throwLockException@util.sys.mjs:128:11
+WrappedLock@util.sys.mjs:143:15
+_lockedSync@service.sys.mjs:1501:6
+sync/<@service.sys.mjs:1475:18
+WrappedCatch@util.sys.mjs:113:27
+sync@service.sys.mjs:1476:7
+1796897565377	Sync.Service	INFO	Cannot start sync: already syncing?
+1796897567000	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1796897570284	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1796897586620	Sync.SyncScheduler	DEBUG	Going to sleep, doing a quick sync.
+1796897586621	Sync.Service	DEBUG	User-Agent: Firefox/161.0.1 (Linux x86_64) FxSync/1.163.0.20261201200315.desktop
+1796897586621	Sync.Service	INFO	Starting sync at 2026-12-10 10:13:06 in browser session AKGJ1BefaaI9
+1796897586622	Sync.Service	DEBUG	Exception calling anonymous function: LockException: Could not acquire lock. Label: "service.js: sync".(resource://services-sync/util.sys.mjs:43:5) JS Stack trace: LockException@util.sys.mjs:43:5
+throwLockException@util.sys.mjs:128:11
+WrappedLock@util.sys.mjs:143:15
+_lockedSync@service.sys.mjs:1501:6
+sync/<@service.sys.mjs:1475:18
+WrappedCatch@util.sys.mjs:113:27
+sync@service.sys.mjs:1476:7
+1796897586623	Sync.Service	INFO	Cannot start sync: already syncing?
+1796902151894	Sync.SyncScheduler	DEBUG	Woke from sleep.
+1796902151898	Sync.SyncScheduler	DEBUG	Network link status changed to "down". Offline?: false
+1796902151898	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1796902151938	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1796902151981	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1796902151999	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1796902160706	Sync.SyncScheduler	DEBUG	Network link status changed to "up". Offline?: false
+1796902160707	Sync.SyncScheduler	DEBUG	Network link looks up. Syncing.
+1796902160786	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1796902160800	Sync.Service	DEBUG	User-Agent: Firefox/161.0.1 (Linux x86_64) FxSync/1.163.0.20261201200315.desktop
+1796902160807	Sync.Service	INFO	Starting sync at 2026-12-10 11:29:20 in browser session AKGJ1BefaaI9
+1796902160810	Sync.Service	DEBUG	Exception calling anonymous function: LockException: Could not acquire lock. Label: "service.js: sync".(resource://services-sync/util.sys.mjs:43:5) JS Stack trace: LockException@util.sys.mjs:43:5
+throwLockException@util.sys.mjs:128:11
+WrappedLock@util.sys.mjs:143:15
+_lockedSync@service.sys.mjs:1501:6
+sync/<@service.sys.mjs:1475:18
+WrappedCatch@util.sys.mjs:113:27
+sync@service.sys.mjs:1476:7
+1796902160814	Sync.Service	INFO	Cannot start sync: already syncing?
+1796902162587	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1796902165142	Sync.Collection	DEBUG	POST fail 401 https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/282813466/storage/tabs?batch=true&commit=true
+1796902165142	Sync.Collection	WARN	POST request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/282813466/storage/tabs?batch=true&commit=true failed with status 401
+1796902165142	Sync.Engine.Tabs	DEBUG	Uploading records failed: 401
+1796902165143	Sync.Service	INFO	Logging out
+1796902165143	Sync.ErrorHandler	INFO	Got 401 response; resetting clusterURL.
+1796902165143	Sync.ErrorHandler	DEBUG	New mid-sync 401 failure. Making a note.
+1796902165147	Sync.ErrorHandler	INFO	Attempting to schedule another sync.
+1796902165147	Sync.Status	DEBUG	Status for engine tabs: error.engine.reason.record_upload_fail
+1796902165147	Sync.Status	DEBUG	Status.service: success.status_ok => error.sync.failed_partial
+1796902165147	Sync.ErrorHandler	DEBUG	tabs failed: {"data":"0","url":"https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/282813466/storage/tabs?batch=true&commit=true","status":401,"success":false,"headers":{"accept-ranges":"bytes","content-length":"1","content-type":"application/json","date":"Thu, 10 Dec 2026 11:29:25 GMT","server":"nginx/1.31.10","vary":"Origin, Access-Control-Request-Method, Access-Control-Request-Headers","via":"1.1 google, 1.1 varnish","x-cache":"MISS","x-cache-hits":"0","x-firefox-spdy":"h2","x-served-by":"cache-lon4221-LON","x-timer":"S1796902165.969902,VS0,VE155","x-weave-timestamp":"1796902165.05"},"obj":0,"failureCode":"error.engine.reason.record_upload_fail"}
+1796902165150	Sync.Synchronizer	INFO	Aborting sync for failure in tabs
+1796902165150	Sync.Synchronizer	DEBUG	Aborting sync, no cluster URL: not uploading new meta/global.
+1796902165155	Sync.Synchronizer	INFO	Sync completed at 2026-12-10 11:29:25 after 8577.58 secs.
+1796902165156	Sync.ErrorHandler	ERROR	Some engines did not sync correctly.
+1796902165160	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1796902165162	Sync.Telemetry	INFO	Early submission of sync telemetry due to changed IDs/NodeType

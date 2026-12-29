@@ -1,0 +1,23 @@
+1798394242088	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1798394243115	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1798394244731	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1798394245947	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1798394288606	Sync.SyncScheduler	DEBUG	Network link status changed to "down". Offline?: false
+1798394288606	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1798394288611	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=schedule)
+1798394288615	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1798394290453	Sync.SyncScheduler	DEBUG	Network link status changed to "up". Offline?: false
+1798394290453	Sync.SyncScheduler	DEBUG	Network link looks up. Syncing.
+1798394290467	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1798394290472	Sync.Service	DEBUG	User-Agent: Firefox/162.0.2 (Linux x86_64) FxSync/1.164.0.20261221130345.desktop
+1798394290472	Sync.Service	INFO	Starting sync at 2026-12-27 17:58:10 in browser session zqeBOqmiwKyO
+1798394290472	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1798394290475	Sync.Status	INFO	Resetting Status.
+1798394290476	Sync.Status	DEBUG	Status.service: success.status_ok => success.status_ok
+1798394290476	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1798394290495	Sync.Resource	WARN	GET request to https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/282786076/info/collections failed: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available
+1798394290495	Sync.Status	DEBUG	Status.sync: success.sync => error.login.reason.network
+1798394290497	Sync.Status	DEBUG	Status.service: success.status_ok => error.sync.failed
+1798394290497	Sync.ErrorHandler	ERROR	Sync encountered an error: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available
+1798394290498	Sync.SyncScheduler	DEBUG	Next sync in 3600000 ms. (why=reschedule)
+1798394290502	Sync.Service	DEBUG	Exception calling anonymous function: [Exception... "The lookup of the hostname failed"  nsresult: "0x804b001e (NS_ERROR_UNKNOWN_HOST)"  location: "<unknown>"  data: no] No traceback available

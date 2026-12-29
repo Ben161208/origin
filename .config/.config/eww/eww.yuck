@@ -1,0 +1,88 @@
+;###################;
+;###COLOUR PICKER###;
+;###################;
+
+(defpoll colours :interval "9999s" "$HOME/.config/eww/widgetScripts/colours.sh")
+
+(defwidget colour-row [label script]
+  (box :space-evenly false :hexpand false :vexpand false :height 30
+    (box :style "padding-left: 5px;" :hexpand true :halign "start" (label :text label))
+    (box :style "padding-right: 7px;" :hexpand true :orientation "horizontal" :space-evenly false :halign "end"
+      (for y in colours
+        (button :vexpand false :valign "center"
+                :onclick "${script} ${y}"
+                :style "background-color: #${y}; color: #${y}; min-height: 20px; min-width: 20px;")))))
+
+(defwidget colourPalletWidget []
+  (box :orientation "vertical" :space-evenly false
+    (colour-row :label "background:" :script "/home/personal/.config/eww/widgetScripts/setColourBackGround.sh")
+    (colour-row :label "text:" :script "/home/personal/.config/eww/widgetScripts/setColorText.sh")))
+
+;########################;
+;###WALLPAPER SELECTOR###;
+;########################;
+
+(defpoll location :interval "100000h" :initial "[]"
+    "/home/personal/.config/eww/widgetScripts/displayImages.sh")
+
+(defwidget wallpaperSelectorWidget []
+    (scroll
+        (box :orientation "vertical" :vexpand true :hexpand true :space-evenly false :class "wallpaperRefresh"
+            (box (button :onclick 'eww reload' (label :text "refresh")))
+            (for i in location
+                (button
+                    :onclick 'awww img ${i} --transition-type random'
+                    (image :path "${i}" :image-width 240)
+                )
+            )
+            (colourPalletWidget)
+        )
+    )
+)
+
+(defwindow wallpaperSelector
+    :geometry (geometry :x "0px"
+                        :y "0px"
+                        :width "250px"
+                        :height "700px"
+                        :anchor "center left")
+    :monitor 0
+    :exclusive true
+    :focusable false
+    :namespace "wallpaperSelector"
+    :class "wallpaperSelector"
+    (wallpaperSelectorWidget)
+)
+
+;#############;
+;###TOP BAR###;
+;#############;
+
+(defpoll timeVar :interval "200ms"
+    'date +%H:%M:%S'
+)
+
+(defpoll battery :interval "200ms"
+    'cat /sys/class/power_supply/BAT0/capacity'
+)
+
+
+(defwidget topCenterWidget []
+    (box :class "topBarContent"
+        (box :halign "center"(label :text "${timeVar} ${battery}%"))
+    )
+)
+
+(defwindow topBar
+    :geometry (geometry :x "0px"
+                        :y "0px"
+                        :width "11%"
+                        :height "40px"
+                        :anchor "top center")
+    :monitor 0
+    :exclusive true
+    :focusable false
+    :namespace "topBar"
+    :class "topBar"
+    (topCenterWidget)
+)

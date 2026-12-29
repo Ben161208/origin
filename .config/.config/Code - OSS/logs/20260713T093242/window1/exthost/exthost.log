@@ -1,0 +1,36 @@
+2026-07-13 09:32:49.834 [info] Extension host with pid 30882 started
+2026-07-13 09:32:50.334 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-07-13 09:32:50.913 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-07-13 09:32:51.218 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-07-13 09:32:51.322 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-07-13 09:32:51.463 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-07-13 09:32:51.645 [info] Eager extensions activated
+2026-07-13 09:32:51.986 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-07-13 09:32:52.001 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-07-13 09:32:56.909 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-07-13 09:32:56.941 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-07-13 09:32:57.124 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-07-13 09:33:23.830 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2026-07-13 09:33:26.293 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-07-13 09:33:26.504 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-07-13 09:33:26.596 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-07-13 09:33:26.781 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-07-13 09:33:26.951 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-07-13 09:33:27.746 [error] Error calling provideChatSessionProviderOptions for handle 1: Cannot find module '/usr/lib/code/extensions/copilot/node_modules/@github/copilot/sdk/index.js' imported from /usr/lib/code/extensions/copilot/dist/extension.js
+2026-07-13 09:36:01.027 [info] Extension host terminating: received terminate message from renderer
+2026-07-13 09:36:01.080 [info] Extension host with pid 30882 exiting with code 0
+2026-07-13 09:36:05.943 [info] Extension host with pid 32645 started
+2026-07-13 09:36:05.944 [info] Skipping acquiring lock for /home/personal/.config/Code - OSS/User/workspaceStorage/dabc1ba201f0680bf3ebd78786975dd7.
+2026-07-13 09:36:06.126 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-07-13 09:36:06.221 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-07-13 09:36:06.385 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-07-13 09:36:06.469 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-07-13 09:36:06.549 [info] Eager extensions activated
+2026-07-13 09:36:06.580 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-07-13 09:36:06.587 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-07-13 09:36:24.775 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-07-13 09:36:25.021 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2026-07-13 09:36:28.085 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2026-07-13 09:37:25.016 [info] ExtensionService#_doActivateExtension vscode.media-preview, startup: false, activationEvent: 'onCustomEditor:imagePreview.previewEditor'
+2026-07-13 09:43:33.566 [info] Extension host terminating: received terminate message from renderer
+2026-07-13 09:43:33.688 [info] Extension host with pid 32645 exiting with code 0

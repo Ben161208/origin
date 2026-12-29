@@ -1,0 +1,13 @@
+ls = list files
+
+ls -la = list in detail
+
+cd = go to that folder
+
+mx = move and rename
+
+mkdir = create directory
+
+rmdir = remove empty directory
+
+systemd-analyze blame = see what slows pc/laptop

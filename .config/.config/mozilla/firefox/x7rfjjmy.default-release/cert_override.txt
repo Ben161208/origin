@@ -1,0 +1,4 @@
+# PSM Certificate Override Settings file
+# This is a generated file!  Do not edit.
+www.crunchyroll.com:443:	OID.2.16.840.1.101.3.4.2.1	A7:64:BB:77:0D:32:2A:AB:E2:FF:D3:3B:BC:CC:39:1F:B3:32:72:A4:A9:18:1B:62:D5:1C:11:F8:63:51:3F:84	
+captiveportal.broxbourne.herts.sch.uk:443:	OID.2.16.840.1.101.3.4.2.1	A7:64:BB:77:0D:32:2A:AB:E2:FF:D3:3B:BC:CC:39:1F:B3:32:72:A4:A9:18:1B:62:D5:1C:11:F8:63:51:3F:84	

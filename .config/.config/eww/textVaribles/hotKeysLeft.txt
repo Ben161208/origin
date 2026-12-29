@@ -1,0 +1,21 @@
+SUPER + Q = terminal
+
+SUPER + ALT + Q = close window
+
+SUPER + E = open file manager
+
+SUPER + ALT + E = open text editor
+
+SUPER + C = open browser
+
+SUPER + ALT + C = switch window orientation
+
+SUPER + R = rofi app menu
+
+SUPER + SHIFT + R = change background
+
+SUPER + V = copy & past clipbord
+
+SUPER + X = specific box screenshot
+
+SUPER + ALT + X = custom box screenshot

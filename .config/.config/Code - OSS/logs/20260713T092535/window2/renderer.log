@@ -1,0 +1,5 @@
+2026-07-13 09:30:09.652 [info] Started local extension host with pid 29822.
+2026-07-13 09:30:11.996 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-13 09:30:16.070 [info] [perf] Render performance baseline is 428ms
+2026-07-13 09:30:16.996 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-13 09:32:16.334 [warning] [DefaultAccount] Attempt 1 to get sessions failed: Canceled

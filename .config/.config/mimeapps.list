@@ -1,0 +1,17 @@
+[Added Associations]
+image/jpeg=gwenview-4.desktop;gwenview-3.desktop;gwenview.desktop;
+image/png=zeditor-3.desktop;zeditor-2.desktop;gwenview-2.desktop;
+text/markdown=zeditor-4.desktop;zeditor.desktop;
+
+[Default Applications]
+application/pdf=org.kde.okular.desktop
+image/jpeg=gwenview-4.desktop;
+image/jpg=org.kde.gwenview.desktop
+image/png=zeditor-3.desktop;
+image/webp=org.kde.gwenview.desktop
+inode/directory=org.kde.dolphin.desktop
+text/html=brave-browser.desktop
+text/markdown=zeditor-4.desktop;
+x-scheme-handler/discord-455712169795780630=discord-455712169795780630.desktop
+x-scheme-handler/http=brave-browser.desktop
+x-scheme-handler/https=brave-browser.desktop

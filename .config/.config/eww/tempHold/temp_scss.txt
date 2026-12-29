@@ -1,0 +1,112 @@
+button{
+    all: unset;
+}
+.dateTime{
+    min-width: 146px;
+    color: #BB77FF;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    border: 2px solid #A700D1;
+}
+
+.safe_battery{
+    min-width: 45px;
+    color: #BB77FF;
+    background-color: #56008F;
+    border-radius: 15px;
+    border: 2px solid #A700D1;
+}
+
+.low_battery{
+    min-width: 45px;
+    color: #BB77FF;
+    background-color: #56008F;
+    border-radius: 15px;
+    border: 2px solid #FF0000;
+}
+
+.shutdown{
+    min-width:19px;
+    min-height: 19px;
+    background-color: #FF0000;
+    border-radius: 15px;
+    border: 2px solid #FF0000;
+}
+
+
+.shutdown:hover{
+    background-color: #FF7070;
+}
+
+.lock{
+    min-width:19px;
+    min-height: 19px;
+    background-color: #545454;
+    border-radius: 15px;
+    border: 2px solid #545454;
+}
+
+
+.lock:hover{
+    background-color: #767676;
+}
+
+.restart{
+    min-width:19px;
+    min-height: 19px;
+    color: #BB77FF;
+    background-color: #008BE6;
+    border-radius: 15px;
+    border: 2px solid #008BE6;
+}
+
+
+.restart:hover{
+    background-color: #88C5EB;
+}
+
+.active4{
+    color: #000000;
+    background: #FFFFFF;
+    min-width:22px;
+    min-height: 19px;
+    border-radius: 15px;
+}
+
+.current4{
+    color: #FF0000;
+    background: #0000FF;
+    min-width:22px;
+    min-height: 19px;
+    border-radius: 15px;
+}
+
+.inactive4{
+    color: #FFFFFF;
+    background: #000000;
+    min-width:22px;
+    min-height: 19px;
+    border-radius: 15px;
+}
+
+.workspace_wrap{
+    color: #FFFFFF;
+    background: #000000;
+    border-radius: 15px;
+}
+
+.workspace_wrap_wrap{
+    color: #FFFFFF;
+    background: #000000;
+    border-radius: 15px;
+    margin: 0px 10px 0px 10px;
+    padding: 10px;
+}
+
+.centre{
+    margin: 0px 350px 0px 400px;
+}
+
+.topbar{
+    background-color: transparent;
+}

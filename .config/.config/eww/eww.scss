@@ -1,0 +1,37 @@
+@import "/home/personal/.config/eww/widgetColours/colourList.scss";
+
+$barColour: #000000;
+$text: #d2fcfb;
+$border: $grey;
+
+button{
+    all: unset;
+    min-height: 20px;
+    min-width: 20px;
+}
+
+.wallpaperSelector{
+    background: transparent;
+}
+
+.wallpaperRefresh{
+    color: $text;
+    background: $barColour;
+    border-radius: 16px;
+    font-family: "JetBrains Mono", sans-serif;
+    font-weight: bold
+}
+
+.topBar {
+    background: transparent;
+    margin: 5px 0px 0px 0px;
+    font-family: "JetBrains Mono", sans-serif;
+    font-size: 16px;
+    font-weight: bold
+}
+
+.topBarContent{
+    background: $barColour;
+    color: $text;
+    border-radius: 20px;
+}

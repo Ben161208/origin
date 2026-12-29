@@ -1,0 +1,14 @@
+ls = list files
+ls -la = list in detail
+cd = go to that folder
+mx = move and rename
+cp = copy
+mkdir = create directory
+rmdir = remove empty directory
+cat = print files
+nano = open basic text editor
+df -h = discspace usage
+free -h = memory usage
+chmod +x = make file exicutable
+date = time and date
+cat /sys/class/power_supply/BAT0/capacity = check battery percentage

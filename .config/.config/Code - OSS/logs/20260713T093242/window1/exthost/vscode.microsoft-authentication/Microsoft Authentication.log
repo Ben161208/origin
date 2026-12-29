@@ -1,0 +1,25 @@
+2026-07-13 09:33:26.889 [info] [getSessions] [all] starting
+2026-07-13 09:33:26.890 [info] [getSessions] [all] returned 0 session(s)
+2026-07-13 09:33:26.890 [info] [getSessions] [all] starting
+2026-07-13 09:33:26.890 [info] [getSessions] [all] returned 0 session(s)
+2026-07-13 09:33:26.890 [info] [getSessions] [all] starting
+2026-07-13 09:33:26.890 [info] [getSessions] [all] returned 0 session(s)
+2026-07-13 09:33:26.902 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-07-13 09:33:26.902 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2026-07-13 09:33:26.917 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-07-13 09:33:27.690 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-07-13 09:33:27.690 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-07-13 09:36:01.072 [info] Microsoft Authentication is deactivating...
+2026-07-13 09:36:28.350 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2026-07-13 09:36:28.400 [info] [getSessions] [all] starting
+2026-07-13 09:36:28.400 [info] [getSessions] [all] returned 0 session(s)
+2026-07-13 09:36:28.400 [info] [getSessions] [all] starting
+2026-07-13 09:36:28.400 [info] [getSessions] [all] returned 0 session(s)
+2026-07-13 09:36:28.400 [info] [getSessions] [all] starting
+2026-07-13 09:36:28.400 [info] [getSessions] [all] returned 0 session(s)
+2026-07-13 09:36:28.423 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-07-13 09:36:28.423 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2026-07-13 09:36:28.439 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-07-13 09:36:29.680 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2026-07-13 09:36:29.680 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2026-07-13 09:43:33.685 [info] Microsoft Authentication is deactivating...

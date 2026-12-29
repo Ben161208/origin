@@ -1,0 +1,13 @@
+cat = print files
+
+nano = open basic text editor
+
+df -h = discspace usage
+
+free -h = memory usage
+
+chmod +x = make file exicutable
+
+date = time and date
+
+cp = copy
